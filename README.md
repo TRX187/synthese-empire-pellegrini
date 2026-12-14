@@ -3,7 +3,7 @@
 **Phrase choc :** Le pouvoir ne se vole pas toujours : parfois, il se construit dans l'ombre.
 
 - **Type de projet :** Jeu vidéo
-- **Auteur :** [Ton nom]
+- **Auteur :** clyff pierre
 
 ## 1. L'analyse des besoins
 
