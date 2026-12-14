@@ -166,5 +166,4 @@ Début du jeu → Gestion des entreprises → Développement de l'empire → App
 - « Paris de nuit depuis la tour Eiffel », par Artūras Kokorevas, [Pexels](https://www.pexels.com/photo/stunning-night-view-of-paris-from-eiffel-tower-29731403/), [Licence Pexels](https://www.pexels.com/license/).
 - « Bureau moderne et luxueux », par Essentia Media, [Pexels](https://www.pexels.com/photo/modern-luxury-office-interior-design-with-open-workspace-33342702/), [Licence Pexels](https://www.pexels.com/license/).
 - **Musique :** Aucune piste précise utilisée pour le moment. Une musique originale ou libre de droits sera choisie et créditée avant la publication.
-- **Contenu généré par IA :** Texte préparé avec l'aide de ChatGPT (GPT-6). Aucun visuel généré par IA prévu pour le projet. Les photographies du moodboard doivent être de vraies images avec leurs crédits.
 - **Propriété intellectuelle :** Projet fictif inspiré de la série Lupin. Les personnages et l'univers appartiennent à leurs ayants droit. Une autorisation serait nécessaire pour une commercialisation officielle.
